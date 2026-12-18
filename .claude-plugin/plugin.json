@@ -1,0 +1,21 @@
+{
+  "name": "spuntly",
+  "version": "1.0.0",
+  "description": "Search, write and get reminded of your Spuntly notes from Claude. Ask Claude to remind you of something and Spuntly rings on your Windows desktop at the right time.",
+  "author": {
+    "name": "Spuntly",
+    "url": "https://spuntly.com"
+  },
+  "homepage": "https://spuntly.com/connect-your-ai",
+  "repository": "https://github.com/Gruppo303/spuntly-for-claude",
+  "license": "MIT",
+  "keywords": [
+    "notes",
+    "reminders",
+    "to-do",
+    "sticky notes",
+    "windows",
+    "productivity"
+  ],
+  "privacyPolicyUrl": "https://spuntly.com/privacy#collega-ai"
+}

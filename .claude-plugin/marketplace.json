@@ -1,0 +1,15 @@
+{
+  "name": "spuntly",
+  "description": "The Spuntly plugin for Claude: notes and reminders that ring on your Windows desktop.",
+  "owner": {
+    "name": "Spuntly",
+    "url": "https://spuntly.com"
+  },
+  "plugins": [
+    {
+      "name": "spuntly",
+      "source": "./",
+      "description": "Search, write and get reminded of your Spuntly notes from Claude."
+    }
+  ]
+}
