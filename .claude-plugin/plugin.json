@@ -1,6 +1,6 @@
 {
   "name": "spuntly",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search, write and get reminded of your Spuntly notes from Claude. Ask Claude to remind you of something and Spuntly rings on your Windows desktop at the right time.",
   "author": {
     "name": "Spuntly",
